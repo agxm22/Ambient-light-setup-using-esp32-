@@ -1,0 +1,3 @@
+First we need to connect the ESP32 to the computer so we can install the LED control firmware.
+Take a USB cable (Micro-USB or Type-C depending on your ESP32 board). Plug one side into the ESP32 and the other side into your PC.
+When you plug it in, the ESP32 should power on and usually a small LED on the board will light up.

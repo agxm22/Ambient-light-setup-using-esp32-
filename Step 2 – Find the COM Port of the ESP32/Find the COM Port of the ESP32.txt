@@ -1,0 +1,33 @@
+ 🌟Make sure you keep your esp32 on non-metallic surface to avoid any chance of short curcuit🌟
+Now we need to check which COM port your ESP32 is using.
+On Windows:
+    1.Press Windows Key + X
+    2.Click Device Manager.
+
+Inside Device Manager, find the section called:
+
+Ports (COM & LPT)
+Click the arrow to expand it.
+You may see something like:
+
+    USB Serial Device (COM3)
+
+             or
+
+    CP210x USB to UART Bridge (COM5)
+
+The COM number (like COM3 or COM5) is the port your ESP32 is connected to.
+
+How to make sure it is correct?
+
+If you are unsure which port belongs to the ESP32, try this simple trick:
+
+    1.Unplug the USB cable from the ESP32
+
+    2.Look at the list in Device Manager
+
+ Plug the ESP32 back in again
+
+  🌟The new port that appears is your ESP32.
+
+Remember this COM port because we will use it in the next step!

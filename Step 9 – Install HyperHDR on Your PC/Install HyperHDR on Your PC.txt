@@ -1,0 +1,7 @@
+Now we install the software that reads screen colors.
+ 
+Download HyperHDR from:
+
+https://github.com/awawa-dev/HyperHDR/releases
+
+Install the program and open it.

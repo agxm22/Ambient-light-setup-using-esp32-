@@ -1,0 +1,26 @@
+Inside hyperHDR:
+
+    1.LED hardware
+
+    2.LED layout
+
+Under Classic Layout (LED Frame):
+
+Write the number of LEDs in Dimension:
+ 
+  top: (LEDs on the top)
+
+  Bottom: (LEDs on the bottom)
+
+  Left: (LEDs on the top Left)
+
+  Right: (LEDs on the Right)
+
+Calibrating LEDs to hyperHDR:
+ 
+ Increase the input position to reach to to point where your LEDs start. 
+ We can reverce the direction of this LEDs maping cycel by check marking on "Reverce direction" button.
+
+ Click on LED numbers to see from where the LED serial of LED strips start adn end.
+ Then adjust it by input postion as per your LED positions on the strip siting behind your moniter.
+

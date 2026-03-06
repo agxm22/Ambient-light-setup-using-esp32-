@@ -1,0 +1,9 @@
+Inside hyperHDR:
+
+ Go to video capturing
+
+Under video capturing:
+
+Disabel every other way of video cpaturing (Instance USB Capture)
+
+Enabel Instance Screen Capture.

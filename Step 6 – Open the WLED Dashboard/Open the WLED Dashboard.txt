@@ -1,0 +1,13 @@
+Now we need the IP address of the ESP32.
+
+You can find it in your router or by using a network scanner.
+
+It will look something like this:
+
+   192.168.1.120
+
+Open this address in your browser:
+
+   http://192.168.1.120
+
+You should now see the WLED dashboard, where you can control the LEDs.

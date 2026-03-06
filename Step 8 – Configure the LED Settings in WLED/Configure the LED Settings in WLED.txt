@@ -1,0 +1,17 @@
+Open the WLED dashboard in your browser.
+
+Go to:
+
+  Config → LED Preferences
+
+Set the following settings:
+
+LED type: WS2812X
+GPIO pin: 2
+LED count: number of LEDs on your strip
+Color order: GRB
+Voltage: 5V
+
+Click Save.
+
+Your LEDs should now be ready.

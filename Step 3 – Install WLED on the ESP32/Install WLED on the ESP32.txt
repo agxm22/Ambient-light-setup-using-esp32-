@@ -1,0 +1,22 @@
+Now we will install the firmware called WLED.
+
+WLED is what allows the ESP32 to control the LED strip.
+
+Open this website in your browser:
+ https://install.wled.me
+
+On the page:
+
+   1.Click Install
+     
+   2.Select ESP32
+
+   3.Choose the COM port you found earlier
+
+   4.Click Connect
+
+   5.Click Install WLED
+
+The installation usually takes about 1–2 minutes.
+
+After the installation finishes, the ESP32 will restart automatically.

@@ -1,0 +1,12 @@
+Attach the LED strip behind your monitor like this:
+
++----------------------+
+|        TOP           |
+|                      |
+| LEFT            RIGHT|
+|                      |
+|       BOTTOM         |
++----------------------+
+
+Point the LEDs towards the wall, not directly toward you.
+This creates a soft glow around the monitor.

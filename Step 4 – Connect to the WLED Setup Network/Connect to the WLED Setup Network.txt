@@ -1,0 +1,15 @@
+After installing WLED, the ESP32 will create its own WiFi network.
+
+Open your WiFi list and look for a network named:
+
+  1.WLED-AP
+
+  2.Connect to this network.
+
+  3.Then click on visit divice
+
+Once connected, open a browser and go to:
+
+  http://4.3.2.1(for e.g)
+
+🌟This will open the WLED setup page.

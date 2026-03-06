@@ -1,0 +1,14 @@
+Now we need to connect the ESP32 to the same WiFi network that your PC is using.
+
+Inside the WLED setup page, you will see fields for WiFi.
+
+Enter:
+
+• Your WiFi name (SSID)
+• Your WiFi password
+
+Then click Save & Connect.
+
+The ESP32 will restart and connect to your home network.
+
+This is important because HyperHDR on your PC will communicate with the ESP32 through this network.

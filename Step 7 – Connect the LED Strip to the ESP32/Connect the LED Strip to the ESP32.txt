@@ -1,0 +1,15 @@
+🌟Now we connect the LED strip
+
+Wire the LED strip like this:
+
+ESP32        LED Strip
+-----        ---------
+5V / VIN  →  5V
+GND       →  GND
+GPIO2     →  DATA
+
+If you have a resistor, place it like this:
+
+GPIO2 → 330Ω resistor → DATA
+
+This helps protect the LED strip from signal spikes.
